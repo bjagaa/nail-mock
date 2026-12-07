@@ -7,6 +7,6 @@ Published with GitHub Pages from the `main` branch, root folder.
 
 ## Updating
 1. Replace `index.html`.
-2. In `sw.js`, bump `VERSION` (for example `nail-mock-v1` → `nail-mock-v2`) so iPads download the new version.
+2. In `sw.js`, bump `VERSION` (for example `nail-mock-v2` → `nail-mock-v3`) so iPads download the new version.
 
 Student progress is saved on each device and tracked by question text.
