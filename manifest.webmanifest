@@ -1,0 +1,14 @@
+{
+  "name": "Virginia Nail Tech Mock Testing Center",
+  "short_name": "Nail Mock",
+  "description": "Virginia nail technician license test prep: NIC-style mock tests, flashcards, and practical exam guide.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#1f4b99",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
