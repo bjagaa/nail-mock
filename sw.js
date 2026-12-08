@@ -1,6 +1,6 @@
 // Offline cache for the Nail Mock app.
 // Change VERSION whenever you upload a new index.html so devices pick up the update.
-const VERSION = 'nail-mock-v2';
+const VERSION = 'nail-mock-v3';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 const NETWORK_WAIT_MS = 4000; // on slow Wi-Fi, give up and use the saved copy after 4 seconds
 
